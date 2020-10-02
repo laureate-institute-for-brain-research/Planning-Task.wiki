@@ -3,7 +3,7 @@
 1) Open up PscychoPy3
 2) Open the **StimTool.py** script in coder view
 3) Click on the Green Running man icon. (or press Ctrl-R) to open up Experiment Runner View
-4) Make sure **StimTool.py** is highlighted and the path is in `C:\Planning-Task*`
+4) Make sure **StimTool.py** is highlighted and the path is in `C:\Planning-Task\`
 5) Click on the Green Running Man Icon. (or Run) to run the script. This should open stim tool dialog.
 
 # On StimTool to run Practice Session
