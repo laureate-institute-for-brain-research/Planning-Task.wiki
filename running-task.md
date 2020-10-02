@@ -23,10 +23,10 @@
 This task is used alongside a button box but using the numerical keys on the keyboard shouls ssuffice.
 Here is the mapping:
 ```
-Blue  - 1
-Yellow - 2 
-Green - 3
-Red - 4
+Blue  - 1 key 
+Yellow - 2 key
+Green - 3 key
+Red - 4 key
 ```
 
 ## Saved Files
