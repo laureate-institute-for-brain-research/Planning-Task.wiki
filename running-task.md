@@ -25,3 +25,5 @@
 Output Data will get saved to `C:/PlanningTask_Temp_Storage/`
 If folder doesn't exist, StimTool will create it.
 To modify this location, it can be set in the `PlanningTask_PracticeSession.params` file under **output_dir**
+
+or for the Scan Session `PlanningTask_ScanSession.params`
