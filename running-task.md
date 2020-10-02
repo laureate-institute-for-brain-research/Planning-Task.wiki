@@ -19,7 +19,15 @@
 
 **Exit Note: Pressing the **esc** key will escape you out of the task at any point.
 
-
+# Key Mapping
+This task is used alongside a button box but using the numerical keys on the keyboard shouls ssuffice.
+Here is the mapping:
+```
+Blue  - 1
+Yellow - 2 
+Green - 3
+Red - 4
+```
 
 ## Saved Files
 Output Data will get saved to `C:/PlanningTask_Temp_Storage/`
