@@ -2,8 +2,8 @@
 * Windows OS
 
 ## 1) Copy Repo to path
-1) [Download repo zip](https://github.com/laureate-institute-for-brain-research/Planning-Task/archive/master.zip)
-2) Move the **Planning-Task-master** folder to `C:\`
+1) [Download repo zip](https://github.com/laureate-institute-for-brain-research/Planning-Task/archive/main.zip)
+2) Move the **Planning-Task-main** folder to `C:\`
 
 ## 2) Installation
 1) Install [PsychoPy3](https://www.psychopy.org/download.html)
