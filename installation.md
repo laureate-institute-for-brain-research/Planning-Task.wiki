@@ -11,6 +11,7 @@
 1) Install [PsychoPy3](https://www.psychopy.org/download.html)
 
 2) Install ASIO4ALL (ignore this step if using a mac)
+
 	Right now, this is necessary to decrease sound latency.  You may not need to take this step depending on your sound card/drivers.
 	ASIO4ALL_2_11_English.exe
 	Test latency by running sound_test.py.
